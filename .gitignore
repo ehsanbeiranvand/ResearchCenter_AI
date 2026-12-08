@@ -1,0 +1,42 @@
+
+# Python environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Private documents and local databases
+documents/
+vector_db/
+vector_db_backup/
+extracted_cache/
+tests/
+archive/
+logs/
+context_debug.txt
+PROJECT_PROGRESS.md
+
+# Text outputs (keep dependencies file)
+*.txt
+!requirements.txt
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Archives and binaries
+*.zip
+cloudflared.exe
+
+# Generated images (except documentation images)
+*.png
+!docs/*.png
+
+# Local experimental files
+backend/new.py
+erswinResearchCenter_AI
