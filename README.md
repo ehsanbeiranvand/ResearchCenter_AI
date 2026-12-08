@@ -112,7 +112,7 @@ The application uses local model inference. Performance depends on the available
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ResearchCenter_AI.git
+git clone https://github.com/ehsanbeiranvand/ResearchCenter_AI.git
 cd ResearchCenter_AI
 ```
 
